@@ -8,11 +8,26 @@ enableRobotsTXT = true
   [[module.imports]]
     path = "github.com/Sped0n/bridget/v2"
 
-[menu]
-  [[menu.main]]
-    name = "Home"
-    url = "/"
-    weight = 1
 
 [outputs]
 page = ["HTML", "JSON"]
+
+
+[params]
+# --- REQUIRED -----------------------------------------------------------------
+
+# description of the site (will be placed in meta)
+description = "Bridget is a minimal Hugo theme designed for photographers/visual artists."
+
+# resize options for dynamic resolution, please refer to https://gohugo.io/content-management/image-processing/#image-processing-options
+loResOpt = "800x webp Lanczos q60"
+hiResOpt = "2500x webp Lanczos q75"
+
+# labels (text shown on the UI)
+[params.labels]
+next = "next"
+prev = "prev"
+close = "close"
+threshold = "Threshold"
+error = "page not found"
+loading = "loading..."
