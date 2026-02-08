@@ -31,3 +31,17 @@ close = "close"
 threshold = "Threshold"
 error = "page not found"
 loading = "loading..."
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      definitionList = true
+      footnote = true
+      linkify = true
+      strikethrough = true
+      table = true
+      taskList = true
+      typographer = true
+
+    [markup.goldmark.renderer]
+      unsafe = true
